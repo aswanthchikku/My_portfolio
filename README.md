@@ -1,76 +1,68 @@
-# Aswanth S: Generative AI & Data Analyst Portfolio
+# 👋 ASWANTH S | GENERATIVE AI & DATA ANALYTICS
 
-A dark, interactive portfolio built with **Three.js + vanilla HTML/CSS/JS**.
-No build step, no framework: open `index.html` and it runs.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=FF8A5B&center=true&vCenter=true&width=700&lines=Generative+AI+Enthusiast;Data+Analytics+Explorer;Artificial+Intelligence+%26+Machine+Learning+Graduate;Building+Interactive+Digital+Experiences" alt="Typing SVG" />
+</p>
 
-![stack](https://img.shields.io/badge/stack-Three.js%20·%20HTML%20·%20CSS%20·%20JS-FF8A5B)
+<p align="center">
+  <a href="https://aswanthchikku.github.io/My_portfolio/">
+    <img src="https://img.shields.io/badge/🚀_EXPLORE_MY_PORTFOLIO-FF8A5B?style=for-the-badge" alt="Portfolio"/>
+  </a>
+  <a href="https://github.com/aswanthchikku">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 
-## What's inside
+---
 
-| Part | What it does |
-|---|---|
-| Hero | 3D liquid-metal orb inside a wireframe shell, orbit rings, glowing nodes, drifting dust, pointer parallax, camera dolly on scroll |
-| Skills | Skill cards for every role (Generative AI, Data, Business Analysis) plus a 3D neural network: hover or tap a node to see the skill and its connections, drag to rotate |
-| Labs | Data lab (live K-Means demo), AI lab (assistant robot that follows the cursor), GenAI lab (prompt, attention, generate), vector-space viewer |
-| Projects | 3D wheel: drag, swipe, use the arrows or arrow keys; click a project to expand its details |
-| Resume | "Download Resume" opens a chooser: Generative AI, Data Analytics or Business Analyst version |
-| Contact | Writes a message and opens it in the visitor's email app (nothing is sent from the page) |
-| Extras | Scroll progress bar, section dots, typing line, scrolling skills band, reveal on scroll, copy-to-clipboard buttons |
+## 🧑‍💻 ABOUT ME
 
-## Run it
+Hello! I'm **Aswanth**, an Artificial Intelligence and Machine Learning graduate passionate about exploring the intersection of **Data Analytics, Generative AI, and technology**.
 
-```bash
-# just open it
-start index.html          # Windows
-open index.html           # macOS
+I enjoy transforming raw data into meaningful insights, exploring intelligent systems, and building interactive applications that combine creativity with technology.
 
-# or serve it (recommended)
-python -m http.server 5173
-```
+- 🎓 B.Sc. Artificial Intelligence and Machine Learning Graduate.
+- 📊 Interested in Data Analytics and Business Intelligence.
+- 🤖 Exploring Generative AI and Large Language Models.
+- 💻 Interested in Python, SQL, and interactive web development.
+- 🚀 Continuously learning and building practical projects.
 
-## Make it yours
+---
 
-1. **Name, email, links, repo URLs**: the `SETTINGS` block at the top of [main.js](main.js).
-   Paste each project's GitHub URL into `projectRepos`.
-2. **Skills and projects**: the `SK` and `PR` lists in [main.js](main.js).
-   To add a project, copy one object in `PR` and add its link in `projectRepos`.
-3. **About, Experience, Education, Certifications**: edit the sections in [index.html](index.html).
-4. **Resumes**: overwrite the three PDFs in `assets/` (keep the names): `Aswanth_S_Resume_GenAI.pdf`, `Aswanth_S_Resume_DataAnalyst.pdf`, `Aswanth_S_Resume_BusinessAnalyst.pdf`.
-   To add a fourth option, copy one `<a class="ropt ...">` block inside `<dialog id="resumeDlg">` in [index.html](index.html).
-5. **Colours**: the variables at the top of [style.css](style.css) (`--bg`, `--ai`, `--da`, `--warm`).
-   The 3D hero palette is the `ACCENT` / `COOL` / `BG` constants at the top of the hero block in [scene.js](scene.js).
-6. **3D detail**: `DETAIL` and the dust counts in the hero block of [scene.js](scene.js).
-   Phones automatically get fewer vertices and particles.
+## 🛠️ TECH STACK
 
-## Files
+### Programming & Web Development
 
-```
-├── index.html        # markup and sections
-├── style.css         # all styles + a responsive section at the end (phones and tablets)
-├── scene.js          # every Three.js scene: 5 labs + the 3D hero (self-contained)
-├── main.js           # settings, skills/projects text, project wheel, contact, menu, effects
-├── build_preview.py  # builds preview.html (everything in one file)
-├── preview.html      # single-file version (CSS, JS and the three resumes inlined)
-└── assets/                 the three resume PDFs (Generative AI, Data Analyst, Business Analyst)
-```
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+</p>
 
-`scene.js` and `main.js` do not depend on each other, so their order in `index.html` does not matter.
-After editing any file, run `python build_preview.py` to refresh `preview.html`.
+### Data Analytics & Visualization
 
-## Mobile, performance, accessibility
+<p>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+</p>
 
-- Responsive from 320 px up, touch-sized controls, safe-area support for notched phones.
-- Every 3D scene pauses when it scrolls out of view; phones use lighter geometry.
-- Respects *reduce motion*: scenes draw a still frame and auto-rotation stops.
-- If WebGL or the CDN is unavailable, the page still works without the 3D scenes.
-- Keyboard: the project wheel works with the arrow keys; controls are real buttons and links.
+### AI / Machine Learning
 
-## Deploy
+<p>
+  <img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/NLP-00897B?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white"/>
+</p>
 
-Upload the folder to any static host (GitHub Pages, Netlify, Vercel). No build command is needed.
-Before publishing, make sure the licence of the reference project (see Credits) allows reuse.
+### Tools & Platforms
 
-## Credits
-
-- The 3D hero is adapted from the reference portfolio supplied by the owner (`scene.js`), re-coloured with this project's palette.
-- [Three.js](https://threejs.org) r128, [Font Awesome](https://fontawesome.com) 6 (free), Google Fonts (Bricolage Grotesque, DM Sans).
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white
